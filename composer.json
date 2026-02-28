@@ -12,9 +12,13 @@
   },
   "require-dev": {},
   "conflict": {
-    "symfony/*": "*",
-    "illuminate/*": "*",
-    "monolog/*": "*"
+    "symfony/symfony": "*",
+    "symfony/http-kernel": "*",
+    "symfony/security": "*",
+    "illuminate/support": "*",
+    "illuminate/encryption": "*",
+    "illuminate/config": "*",
+    "monolog/monolog": "*"
   },
   "autoload": {
     "psr-4": {
