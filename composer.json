@@ -1,0 +1,30 @@
+{
+  "name": "dis-fx/fx-vault",
+  "description": "100% proprietary secrets foundation - zero third-party dependencies",
+  "type": "library",
+  "license": "proprietary",
+  "homepage": "https://github.com/dis-fx/fx-vault",
+  "support": {
+    "email": "framework@digitalintelligentsolutions.om"
+  },
+  "require": {
+    "dis-fx/fx-nucleus": "^0.1.0|dev-master"
+  },
+  "require-dev": {},
+  "conflict": {
+    "symfony/*": "*",
+    "illuminate/*": "*",
+    "monolog/*": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Dis\\FictionX\\Vault\\": "src/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": false
+  }
+}
